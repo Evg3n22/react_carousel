@@ -1,0 +1,1 @@
+.Carousel{width:1300px}.Carousel__list{padding:0;overflow:hidden;width:var(--frame-size)}.Carousel__view{display:flex;transition:all var(--animation-duration) ease}
